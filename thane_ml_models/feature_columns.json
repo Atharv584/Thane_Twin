@@ -1,0 +1,12 @@
+[
+  "month",
+  "day_of_week",
+  "is_weekend_or_holiday",
+  "tempMin_lag1",
+  "tempMax_lag1",
+  "rainMm_lag1",
+  "humidityPct_lag1",
+  "pressureHpa_lag1",
+  "windMaxKmh_lag1",
+  "aqi_lag1"
+]

@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f4f5;
+    color: #111111;
+  }
+}
+
+/* Sharp monochrome MapLibre controls */
+.maplibregl-ctrl-group {
+  background: #ffffff !important;
+  border: 1px solid #111111 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.maplibregl-ctrl-group button {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border-bottom: 1px solid #e4e4e7 !important;
+  border-radius: 0 !important;
+}
+
+.maplibregl-ctrl-group button:hover {
+  background: #f4f4f5 !important;
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: #52525b !important;
+  font-size: 10px !important;
+  border-radius: 0 !important;
+  padding: 2px 6px !important;
+  margin: 0 !important;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: #111111 !important;
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "REP-1797946459702",
+    "title": "Potholes on Ghodbunder Service Road",
+    "description": "Deep potholes causing two-wheeler skids near Kasarvadavali.",
+    "location": "Ghodbunder Road, Thane West",
+    "citizenName": "Amit Patil",
+    "citizenContact": "amit.patil@example.com",
+    "photoDataUrl": null,
+    "submittedAt": "2026-12-22T13:34:19.702Z",
+    "targets": [
+      {
+        "authority": "TMC",
+        "unit": "Road Maintenance",
+        "status": "RESOLVED",
+        "resolvedAt": "2026-12-22T13:35:10.056Z"
+      },
+      {
+        "authority": "Hospital",
+        "unit": "Thane Civil (CSMH) Hospital",
+        "status": "OPEN",
+        "resolvedAt": null
+      }
+    ]
+  },
+  {
+    "id": "REP-1797946459698",
+    "title": "Ambulance Access Blocked",
+    "description": "Illegal parking outside emergency gate slowing ambulance entry.",
+    "location": "Eastern Express Highway, Thane West",
+    "citizenName": "Dr. Sneha Kulkarni",
+    "citizenContact": "9819044556",
+    "photoDataUrl": null,
+    "submittedAt": "2026-12-22T13:34:19.698Z",
+    "targets": [
+      {
+        "authority": "Hospital",
+        "unit": "Jupiter Hospital",
+        "status": "OPEN",
+        "resolvedAt": null
+      },
+      {
+        "authority": "Police",
+        "unit": "Thane Nagar Police Station",
+        "status": "OPEN",
+        "resolvedAt": null
+      }
+    ]
+  },
+  {
+    "id": "REP-1797946459618",
+    "title": "Waterlogging near Majiwada Flyover",
+    "description": "Heavy water accumulation blocking two lanes on Eastern Express Highway.",
+    "location": "Majiwada Junction, Thane West",
+    "citizenName": "Rohan Deshmukh",
+    "citizenContact": "9820011223",
+    "photoDataUrl": null,
+    "submittedAt": "2026-12-22T13:34:19.619Z",
+    "targets": [
+      {
+        "authority": "TMC",
+        "unit": "Drainage",
+        "status": "RESOLVED",
+        "resolvedAt": "2026-12-22T13:34:19.716Z"
+      },
+      {
+        "authority": "Police",
+        "unit": "Kapurbawdi Police Station",
+        "status": "OPEN",
+        "resolvedAt": null
+      }
+    ]
+  }
+]
