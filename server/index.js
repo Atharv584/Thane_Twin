@@ -793,8 +793,7 @@ app.get('/api/predict', (req, res) => {
   execFile(pyBin, [scriptPath, String(days)], { timeout: 15000 }, (err, stdout, stderr) => {
     if (err) {
       return res.status(500).json({
-        error: 'ML prediction failed. Ensure Python packages (joblib, pandas, scikit-learn, xgboost) are installed.',
-        details: stderr || err.message,
+        error: `ML prediction failed: ${stderr || err.message}`,
       });
     }
     try {
