@@ -789,7 +789,8 @@ app.post('/api/chat', (req, res) => {
 app.get('/api/predict', (req, res) => {
   const days = Math.max(1, Math.min(365, Number(req.query.days) || 1));
   const scriptPath = path.join(__dirname, '..', 'ml', 'predict.py');
-  execFile('python', [scriptPath, String(days)], { timeout: 15000 }, (err, stdout, stderr) => {
+  const pyBin = process.platform === 'win32' ? 'python' : 'python3';
+  execFile(pyBin, [scriptPath, String(days)], { timeout: 15000 }, (err, stdout, stderr) => {
     if (err) {
       return res.status(500).json({
         error: 'ML prediction failed. Ensure Python packages (joblib, pandas, scikit-learn, xgboost) are installed.',
