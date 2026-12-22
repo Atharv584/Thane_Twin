@@ -1,0 +1,47 @@
+[
+  {
+    "id": "USR-DUMMY-1",
+    "name": "Aarav Joshi",
+    "email": "aarav.joshi@thane.in",
+    "passwordHash": "022d940e4138dc47a5e248c41128cfe242bbe08bde9473c35fb77bbc0f17efaf",
+    "role": "citizen",
+    "unit": null,
+    "createdAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
+    "id": "USR-DUMMY-2",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@thane.in",
+    "passwordHash": "12b6b95e3ec942efde633d0d532ec9782963cb136407c156cab0f08ff6af56f0",
+    "role": "citizen",
+    "unit": null,
+    "createdAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
+    "id": "USR-DUMMY-3",
+    "name": "Rohan Deshmukh",
+    "email": "rohan.deshmukh@thane.in",
+    "passwordHash": "62dee96a5e36821d10db65e815ea1451a4f10a86fe1350788614398e9dc4b046",
+    "role": "citizen",
+    "unit": null,
+    "createdAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
+    "id": "USR-DUMMY-4",
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@thane.in",
+    "passwordHash": "f46271dbaf814cb92d7a93ba8ace73243da7b3ddb593896b5182922bd8cee56c",
+    "role": "citizen",
+    "unit": null,
+    "createdAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
+    "id": "USR-DUMMY-5",
+    "name": "Vikram Patil",
+    "email": "vikram.patil@thane.in",
+    "passwordHash": "50fa54e36330426f565baab0305261196d4dfe6a20c3c1847cda363a7b3b27c6",
+    "role": "citizen",
+    "unit": null,
+    "createdAt": "2026-12-22T00:00:00.000Z"
+  }
+]
