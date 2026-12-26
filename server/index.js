@@ -389,6 +389,10 @@ async function fetchAndStoreTelemetry(days = 60) {
 
   const nowIso = new Date().toISOString();
 
+  const existingDb = readDb();
+  const finalRows =
+    rows.length > 0 ? rows.reverse() : Array.isArray(existingDb?.rows) ? existingDb.rows : [];
+
   const payload = {
     lastSyncedAt: nowIso,
     latest: {
@@ -414,7 +418,7 @@ async function fetchAndStoreTelemetry(days = 60) {
       pm10: waqiOk ? (waqiRes.data?.iaqi?.pm10?.v ?? aqiHist?.current?.pm10 ?? null) : (aqiHist?.current?.pm10 ?? null),
       stations,
     },
-    rows: rows.reverse(), // Most recent first
+    rows: finalRows,
   };
 
   writeDb(payload);
