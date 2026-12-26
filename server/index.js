@@ -786,7 +786,16 @@ app.post('/api/chat', (req, res) => {
 });
 
 // ML Predictions Endpoint (runs ml/predict.py against data/telemetry.json)
-app.get('/api/predict', (req, res) => {
+app.get('/api/predict', async (req, res) => {
+  try {
+    let db = readDb();
+    if (!db || !Array.isArray(db.rows) || db.rows.length === 0) {
+      db = await fetchAndStoreTelemetry(365);
+    }
+  } catch {
+    // Proceed; predict.py will report if telemetry.json is still missing
+  }
+
   const days = Math.max(1, Math.min(365, Number(req.query.days) || 1));
   const scriptPath = path.join(__dirname, '..', 'ml', 'predict.py');
   const pyBin = process.platform === 'win32' ? 'python' : 'python3';
